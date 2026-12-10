@@ -1,0 +1,14 @@
+# Scratch / temp work (previews, helper scripts, old design versions)
+.scratch/
+
+# SolidCraft lock and backup files
+.~*.lock
+*.lock
+*.sc.bak
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+__pycache__/
