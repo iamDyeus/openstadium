@@ -86,7 +86,7 @@ openstadium/
     ├── parts/                   # ready-to-use files, one folder per part
     │   └── 0X_<part>/           #   <part>.step / .stl / .3mf, OSPM-0X drawing (PDF), render (PNG)
     ├── drawings/                # the full 4-sheet drawing set (PDF)
-    ├── openstadium_phone-mount_all-parts.step   # every printed part in one STEP, in assembly position
+    ├── openstadium_phone-mount_all-parts.step   # the assembled mount in one STEP (cradle, cover, mount, 4 straps)
     └── workspace/               # the SolidCraft source
         ├── openstadium_phone-mount.sc           # parametric design + drawings (open in SolidCraft)
         └── DESIGN_NOTES.md                      # design history, decisions and checks
