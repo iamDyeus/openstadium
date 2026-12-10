@@ -107,3 +107,11 @@ To change the design (yaw angle, tilt, phone size and so on), open `cad/workspac
 Ideas, print reports and photos of your setup are very welcome. Please open an issue. When you report a print, include your printer, material and settings.
 
 **Author:** Arsh ([@iamdyeus](https://github.com/iamdyeus))
+
+---
+
+## License
+
+The OpenStadium hardware (CAD, print files, drawings and images) is licensed under the **[CERN Open Hardware Licence v2, Strongly Reciprocal](LICENSE)** (`CERN-OHL-S-2.0`), an OSI-approved open-source licence.
+
+You may use, study, modify, make and sell the mount. If you distribute the design or products made from it, modified or not, you must share your design source under the same licence.
