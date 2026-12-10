@@ -6,6 +6,8 @@ It is planned as a full project: hardware, capture app, stitching and match vide
 
 ![OpenStadium Phone-Mount, camera side](images/assembly-front.png)
 
+▶ **[Watch the 15-second demo](demo.mp4)**: the mount, its features, and how it covers a pitch from one touchline.
+
 ---
 
 ## Status
