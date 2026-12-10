@@ -32,7 +32,9 @@ A 3D-printed cradle that holds two phones back-to-back in a **V**, so their main
 - **No tools needed to load a phone:** TPU straps hold each phone against the wall and the ledge. Fits phones up to 178 × 84 mm and 8–18 mm thick (case included).
 - **Magnetic weather cover:** six magnet pairs hold it on, louvers let heat out, and cable notches let you charge during the match. It sheds rain but is **not waterproof**.
 - **Mount it anywhere:** a standard ¼"-20 tripod thread, a GoPro-style tilt hinge (−10° to +30°, with a scale), and a base that screws, straps or zip-ties onto fences, posts (Ø20–32) or net frames. It has a bubble level so you can set it straight.
-- **Shims:** optional 6 and 12 mm end-stop shims slide a smaller phone along so its lens sits centred in the window.
+- **Optional stop shims:** a 6 or 12 mm spacer pegs into a small hole next to each wing's end stop and moves the phone further out along the wing. Use one if your lens sits too close to the window edge, or to line up the lenses of two different phones. [How and where they go →](cad/parts/05_stop-shims)
+
+  <img src="cad/parts/05_stop-shims/shim-in-use_closeup.png" width="60%" alt="12 mm stop shim (orange) installed between the end stop and the phone">
 
 ### Parts
 
